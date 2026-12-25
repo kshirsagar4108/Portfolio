@@ -11,11 +11,13 @@ Thumbs.db
 desktop.ini
 
 # ============================
-# Personal / Sensitive Docs
+# Personal / Sensitive Docs & Roadmaps
 # ============================
 about-me.md
 about-me*.md
 *about-me*
+portfolio-roadmap.md
+*roadmap*
 
 # ============================
 # Environment & Secrets
