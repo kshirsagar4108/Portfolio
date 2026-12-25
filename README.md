@@ -52,6 +52,6 @@ A fast, developer-console-inspired portfolio website.
 ---
 
 ## 📬 Connect With Me
-- **Portfolio:** [krishna.dev](#)
+- **Portfolio:** [krishna.dev](https://krishna-dev-xd.netlify.app/)
 - **GitHub:** [GitHub Profile](https://github.com/)
 - **LinkedIn:** [LinkedIn Profile](https://linkedin.com/)
